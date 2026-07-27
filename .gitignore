@@ -1,0 +1,3 @@
+# The build is 127 MB. GitHub hard-blocks any file over 100 MB on push, so this
+# must NOT be committed — upload it as a Release asset instead. See README.
+*.exe
